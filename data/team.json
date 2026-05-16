@@ -1,0 +1,56 @@
+[
+  {
+    "id": "1",
+    "name": "Andi Pratama",
+    "role": "CEO & Founder",
+    "bio": "Berpengalaman lebih dari 10 tahun di industri teknologi. Memiliki visi untuk membawa inovasi digital ke seluruh Indonesia.",
+    "image": "https://i.pravatar.cc/300?img=11",
+    "skills": ["Leadership", "Business Strategy", "Product Vision"],
+    "email": "andi@vinixtech.com"
+  },
+  {
+    "id": "2",
+    "name": "Sari Dewi",
+    "role": "CTO",
+    "bio": "Ahli dalam arsitektur sistem dan pengembangan perangkat lunak skala besar. Lulusan terbaik dari ITB.",
+    "image": "https://i.pravatar.cc/300?img=5",
+    "skills": ["System Architecture", "Cloud Computing", "DevOps"],
+    "email": "sari@vinixtech.com"
+  },
+  {
+    "id": "3",
+    "name": "Budi Santoso",
+    "role": "Lead Developer",
+    "bio": "Full-stack developer dengan keahlian di React, Next.js, dan Node.js. Kontributor aktif open-source.",
+    "image": "https://i.pravatar.cc/300?img=12",
+    "skills": ["React", "Next.js", "Node.js", "TypeScript"],
+    "email": "budi@vinixtech.com"
+  },
+  {
+    "id": "4",
+    "name": "Maya Putri",
+    "role": "UI/UX Designer",
+    "bio": "Desainer kreatif yang fokus pada pengalaman pengguna. Mengutamakan desain yang intuitif dan estetis.",
+    "image": "https://i.pravatar.cc/300?img=9",
+    "skills": ["Figma", "User Research", "Prototyping", "Design System"],
+    "email": "maya@vinixtech.com"
+  },
+  {
+    "id": "5",
+    "name": "Rizky Firmansyah",
+    "role": "Backend Engineer",
+    "bio": "Spesialis backend dengan pengalaman di microservices dan database optimization. Suka tantangan teknis.",
+    "image": "https://i.pravatar.cc/300?img=53",
+    "skills": ["Python", "Go", "PostgreSQL", "Redis"],
+    "email": "rizky@vinixtech.com"
+  },
+  {
+    "id": "6",
+    "name": "Dina Rahmawati",
+    "role": "Project Manager",
+    "bio": "Project manager bersertifikat PMP dengan track record mengelola proyek-proyek besar secara efisien.",
+    "image": "https://i.pravatar.cc/300?img=32",
+    "skills": ["Agile", "Scrum", "JIRA", "Stakeholder Management"],
+    "email": "dina@vinixtech.com"
+  }
+]

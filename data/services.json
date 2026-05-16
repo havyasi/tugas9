@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "title": "Web Development",
+    "description": "Membangun aplikasi web modern dan responsif menggunakan teknologi terkini seperti React, Next.js, dan Node.js.",
+    "icon": "🌐",
+    "features": [
+      "Single Page Application (SPA)",
+      "Progressive Web App (PWA)",
+      "E-Commerce Platform",
+      "Content Management System"
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Mobile App Development",
+    "description": "Pengembangan aplikasi mobile cross-platform yang elegan dan berperforma tinggi untuk iOS dan Android.",
+    "icon": "📱",
+    "features": [
+      "React Native Development",
+      "Flutter Development",
+      "Native iOS & Android",
+      "App Store Optimization"
+    ]
+  },
+  {
+    "id": 3,
+    "title": "UI/UX Design",
+    "description": "Desain antarmuka pengguna yang intuitif dan menarik, berfokus pada pengalaman pengguna yang optimal.",
+    "icon": "🎨",
+    "features": [
+      "User Research & Analysis",
+      "Wireframing & Prototyping",
+      "Design System Creation",
+      "Usability Testing"
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Cloud Solutions",
+    "description": "Solusi infrastruktur cloud yang scalable dan aman untuk mendukung pertumbuhan bisnis Anda.",
+    "icon": "☁️",
+    "features": [
+      "AWS & Google Cloud",
+      "CI/CD Pipeline",
+      "Container Orchestration",
+      "Cloud Migration"
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Data Analytics",
+    "description": "Analisis data mendalam untuk mengubah data mentah menjadi insight bisnis yang actionable.",
+    "icon": "📊",
+    "features": [
+      "Business Intelligence",
+      "Data Visualization",
+      "Predictive Analytics",
+      "Real-time Dashboard"
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Cybersecurity",
+    "description": "Layanan keamanan siber komprehensif untuk melindungi aset digital dan data sensitif perusahaan Anda.",
+    "icon": "🔒",
+    "features": [
+      "Security Audit",
+      "Penetration Testing",
+      "Incident Response",
+      "Compliance Management"
+    ]
+  }
+]
